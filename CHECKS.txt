@@ -1,0 +1,7 @@
+base: 18 rectangle laws, 21 singleton/pair all-one moments; crossing counts 2,0
+k=2: 45 rectangle laws, 55 moments, 12 equally weighted outcomes, crossing counts [2, 0]
+k=3: 45 rectangle laws, 175 moments, 12 equally weighted outcomes, crossing counts [2, 0]
+k=4: 63 rectangle laws, 793 moments, 24 equally weighted outcomes, crossing counts [2, 0]
+k=5: 84 rectangle laws, 3472 moments, 48 equally weighted outcomes, crossing counts [2, 0]
+k=6: 108 rectangle laws, 14892 moments, 96 equally weighted outcomes, crossing counts [2, 0]
+geometry: 2512 signed threshold pairs, 80 compatible multi-seed sets, 3246 regions; all checks PASS

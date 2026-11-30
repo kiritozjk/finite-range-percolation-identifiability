@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this versioned research note and reproducibility archive."
+title: "Identical rectangular count laws and opposite percolation in finite-range dependent random fields"
+type: software
+version: "0.2"
+date-released: 2026-11-30
+authors:
+  - given-names: Jingkun
+    family-names: Zhang
+    orcid: "https://orcid.org/0009-0002-5055-2527"
+    affiliation: Independent Researcher
+repository-code: "https://github.com/kiritozjk/finite-range-percolation-identifiability"
+abstract: "Finite-range dependent percolation non-identifiability under matching rectangular count laws and low-order joint laws. ChatGPT (OpenAI) credited as AI research collaborator; not peer reviewed."

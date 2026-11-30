@@ -1,0 +1,25 @@
+{
+  "title": "Identical rectangular count laws and opposite percolation in finite-range dependent random fields",
+  "creators": [
+    {
+      "name": "Zhang, Jingkun",
+      "orcid": "0009-0002-5055-2527",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "<p>For each fixed integer k &gt;= 2, two binary stationary random fields on the square lattice are constructed as bounded-radius translation-equivariant factors of iid marks, with a common positive uniform finite-energy bound, identical occupation-count laws on every individual finite axis-aligned rectangle, and identical joint laws on every set of at most k sites. One percolates almost surely and the other almost surely does not. The pair and constants may depend on k. This is not k-wise independence or equality of the joint vector of all counts. The analytic proof has been internally audited; finite exact checks support the local modules and geometry, not the infinite-phase proof. Exhaustive novelty, independent review and full formalization remain open.</p><p>Jingkun Zhang is the accountable human author (Independent Researcher, ORCID 0009-0002-5055-2527). ChatGPT (OpenAI) is credited as a substantive AI research collaborator, not a scholarly author.</p><p>Original scholarly text, figures and documentation are licensed CC BY 4.0 and original Python code MIT, only to the extent of rights held. Third-party materials and independently owned content are excluded. The frozen PDF and ZIP retain historical private-candidate wording, superseded for approved materials by the authorization of 2026-11-30. No exclusive rights over mathematical facts are claimed.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "0.2",
+  "language": "eng",
+  "keywords": [
+    "percolation",
+    "finite-range dependence",
+    "factor of iid",
+    "random fields",
+    "identifiability",
+    "rectangular count distributions",
+    "finite energy"
+  ]
+}
