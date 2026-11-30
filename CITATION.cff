@@ -11,3 +11,5 @@ authors:
     affiliation: Independent Researcher
 repository-code: "https://github.com/kiritozjk/finite-range-percolation-identifiability"
 abstract: "Finite-range dependent percolation non-identifiability under matching rectangular count laws and low-order joint laws. ChatGPT (OpenAI) credited as AI research collaborator; not peer reviewed."
+doi: "10.5281/zenodo.24688606"
+url: "https://doi.org/10.5281/zenodo.24688606"
